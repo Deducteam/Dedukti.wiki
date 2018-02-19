@@ -18,9 +18,7 @@
 
   * Repo officiel (Rodolphe et moi) : On doit proposer Dedukti sur le repo officiel d'Opam, seulement la version 2.5.1.
 
-**Build-system**
-
-(François et Rodolphe)
+**Build-system** (François et Rodolphe)
 
   * On se passe d'Oasis qui est une dépendance bien grosse pour un projet aussi petit que Dedukti et on se limite à Menhir comme dépendance (+ OCamlBuild et OCamlFind qui sont les dépendances de Menhir de toute façon)
 
