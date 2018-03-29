@@ -1,7 +1,6 @@
+[[Next meeting]]
+15 March 2018
 [[1 March 2018]]
-
 [[8 February 2018]]
-
 [[1 February 2018]]
-
 [[18 January 2018]]
