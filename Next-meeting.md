@@ -1,0 +1,4 @@
+- The OpenStack platform of Inria Saclay (Yacine and Guillaume Burel)
+- Regeneration of Zenon proofs from the BWare problem database (Yacine)
+- Regeneration of Dedukti files from the previous Zenon proofs (Yacine)
+- Regeneration of Dedukti files from iProverModulo (Guillaume Burel)
