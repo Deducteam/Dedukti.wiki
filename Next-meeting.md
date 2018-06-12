@@ -4,4 +4,8 @@ Possible dates:
 - Friday 20 July
 
 Program (add what you want):
-
+- Discussion on the syntax of Dedukti
+  * Should we completely redesign it?
+  * What features in the base language? (let, ...)
+  * Definable symbols by default?
+  * ...
