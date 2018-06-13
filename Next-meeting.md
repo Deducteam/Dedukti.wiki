@@ -5,6 +5,8 @@ Possible dates:
 
 Program (add what you want):
 
+- Point on the current version (2.6) of Dedukti (now on the main ocaml opam repo) and the tools generating Dedukti files. Which tools are not on Github yet? Which tools do not use CI with Travis yet?
+
 - Discussion on the syntax of Dedukti (proposed by Rodolphe and Frédéric).
 The extension of Dedukti into a proof assistant requires to extend it with a tactic language. I propose to use Ssreflect. Then, it would be nice to have something uniform and more user-friendly than something like #CMD.
   * Should we completely redesign it?
