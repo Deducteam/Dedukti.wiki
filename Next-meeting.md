@@ -10,3 +10,7 @@ Program (add what you want):
   * Support for pre-processing/desugaring? (Sukerujo)
   * Definable symbols by default?
   * ...
+
+- Polarized Dedukti
+  * Syntax of the polarized rules (for the moment it is `-->+` and `-->-`)
+  * Merge into master ?
