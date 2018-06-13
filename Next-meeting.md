@@ -4,12 +4,13 @@ Possible dates:
 - Friday 20 July
 
 Program (add what you want):
-- Discussion on the syntax of Dedukti
+- Discussion on the syntax of Dedukti (proposed by Rodolphe and Frédéric)
   * Should we completely redesign it?
   * What features in the base language? (let, ...)
   * Support for pre-processing/desugaring? (Sukerujo)
   * Definable symbols by default?
   * ...
+The extension of Dedukti into a proof assistant requires to extend it with a tactic language. I propose to use Ssreflect. Then, it would be nice to have something uniform and more user friendly than something like #CMD.
 
 - Polarized Dedukti
   * Syntax of the polarized rules (for the moment it is `-->+` and `-->-`)
