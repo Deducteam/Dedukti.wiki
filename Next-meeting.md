@@ -18,3 +18,7 @@ The extension of Dedukti into a proof assistant requires to extend it with a tac
 - Polarized Dedukti (proposed by Guillaume Burel)
   * Syntax of the polarized rules (for the moment it is `-->+` and `-->-`)
   * Merge into master ?
+
+- Logipedia (Gilles): I have one suggestion : now that we have an online library of proofs, we should be able to reference in a Dedukti proof, a variable by its url.
+For instance, imagine that the page logipedia.science/pi is a proof of a theorem A and I want to prove (A /\ A). I should be able, instead of downloading the proof in my local library, to write the proof <logipedia.science/pi, logipedia.science/pi>. The proof-checker could trust Logipedia, but
+it should check that all free variables of pi are declared in my local context (this is the purpose of the indirect dependences / theory of the page logipedia.science/pi). 
