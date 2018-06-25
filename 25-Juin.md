@@ -9,11 +9,14 @@ Problèmes à garder deux systèmes
 - Risque de perdre tout le code lambdapi et les développements associés (variable d'unification) quand Rodolphe part.
   - Les membres capables de potentiellement reprendre le développemnt : Franck, Bruno, Frédéric
 
-Quels outils de l'équipe sont sur github ?
-- Zenon est encore sur la forge
-- Focalize : c'est pas notre problème, c'est le projet d'une autre équipe
-- iProverModulo est sur le compte de Guillaume -> à déplacer sur le repo de l'équipe.
-- Holide, Matita, Coqine, etc génèrent des choses typecheckable par Dedukti mais pas d'intégration continue 
+Quels outils de l'équipe sont sur Github ? Lesquelles
+- Zenon est encore sur la forge, les fichiers générés sont sur le site de l'équipe. Ils mettent 1h à être vérifiés. Le lien est sur la page de Dedukti.
+- Focalize : c'est pas notre problème, c'est le projet d'une autre équipe. Trop de systèmes ("des milliers", -Gilles) génèrent du Dedukti, on ne peut pas s'occuper de tous.
+- iProverModulo est sur le compte de Guillaume -> à déplacer sur le repo de l'équipe. Le lien est sur la page de Dedukti. Quelques petites corrections à effectuer (dans les Makefile, etc).
+- Holide, Matita, Coqine, etc génèrent des fichiers typecheckable par Dedukti mais pas d'intégration continue mise en place. Les bibliothèques générées pas ces fichiers sont stockés quelquepart et sont type checkés de temps en temps manuellement par Dedukti.
+
+
+
 
 
 
