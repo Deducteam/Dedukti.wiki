@@ -1,4 +1,4 @@
-Jeudi 13 septembre
+Thursday, September 13th
 
 Programme:
 - Adding injective symbols
