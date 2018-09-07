@@ -1,4 +1,4 @@
-[Date to be decided](https://framadate.org/jhrictxYXk1a36CYyNv1Yt7L/admin)
+Jeudi 13 septembre
 
 Programme:
 - Adding injective symbols
@@ -9,3 +9,4 @@ Programme:
 - Point on Lambdapi user interface (Emilio?)
 - Point on Lambdapi tactics (Aris and Franck)
 - A new typing algorithm for rewrite rules to prove subject reduction
+- Characters allowed in symbol names (Why /,+,*,%,=,@,?... are not allowed?) (Guillaume G.)
