@@ -1,5 +1,7 @@
 [[Next meeting]]
 
+[[13 September 2018]]
+
 [[25 June 2018]]
 
 [[3 May 2018]]
