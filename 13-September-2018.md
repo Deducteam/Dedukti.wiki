@@ -12,3 +12,4 @@ Programme:
 - Point on Lambdapi tactics (Aris and Franck)
 - A new typing algorithm for rewrite rules to prove subject reduction
 - When do we do the next release? Which new features do we add (polarized rewrite rules, AC, export termination problem file)?
+- Non-terminating file in the iProver library (Guillaume G., Rodolphe)
