@@ -1,7 +1,7 @@
 LSV library, 9:30-12:00
 
 Programme:
-- Adding injective symbols
+- Adding injective symbols / conditional rewriting
 - Remove brackets?
 - Comparison of performances between Lambdapi and Dedukti (Rodolphe)
 - Compatibility between Lambdapi and Dedukti (WHNF for example)
