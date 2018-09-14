@@ -1,4 +1,4 @@
-TBA
+TBD: https://doodle.com/poll/h69fvx67gm7ewrw2
 
 Program:
 - termination of rules in iProverModulo files? (G. Genestier, G. Burel)
