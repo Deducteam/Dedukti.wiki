@@ -16,30 +16,38 @@ Agenda:
 
 # Speed: Lambdapi and Dedukti
 
+See https://github.com/rlepigre/lambdapi/blob/master/PERFS.md
+
 - `Lambdapi` and `Dedukti` are quite similar. Sometimes `Lambdapi` is better than `Dedukti` (30% for Focalide and VerInE). For the other libraries `Dedukti` is better. However, the `Zenon` library is really faster to check in `Dedukti` than in `Lambdapi`. It remains to investigate the reasons for these results.
-- 
+- It would be nice compare Lambdapi and Dedukti on Matita without the unique file that takes so long.
 
 # Compatibility between Lambdapi and Dedukti
 
 - Libraries should be updated so that the command "#REQUIRE" becomes mandatory.
 - #EVAL[WHNF] will stay different
 
-# Internship
+# Ideas of internship
 
-- F. Blanqui : Decision trees for `lambdapi`
-- F. Blanqui : Misfix operators for `lambdapi`
+- Everyone should think of possible subjects
+- Decision trees for `lambdapi`
+- Misfix operators for `lambdapi` (not urgent)
+- Rewriting modulo AC in Lambdapi
+- injectivity
+- conditional rewriting
 
 # New syntax
 
-A file was presented by Rodolphe (TODO link):
+A file was presented by Rodolphe:
+
+See https://github.com/rlepigre/lambdapi/blob/new_parser/new_syntax.bnf
 
 - Should we force Unicode? 
 - Should we use Unicode for identifiers?
 - Arrows symbols: What should you use?
-- Left parameters for theorems? (mathcomp)
+- Left parameters for theorems? (mathcomp) YES
 - `definition` with tactics?
 - No misfix operator
-- `kind` in the syntax
+- `KIND` in the syntax
 
 # Brackets
 
