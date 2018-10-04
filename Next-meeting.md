@@ -23,4 +23,3 @@ Program:
 - Franck prévoit de développer une librairie d'arithmétique avec le set de nouvelles tactiques développé en lambdapi
 - Les tactiques implémentés pour le moment : (intro ; refine ; apply ; refl ; symmetry ; rewrite). Sur le court terme, la tactique induction serait implémenté.
 - L'interface "ça va". Émilio propose un stagiaire pour gérer le protocole "lsp" avec Dedukti pour emacs. Émilio a proposé ce matin un nouveau paquet : "lambdapi-lsp". Rodolphe se propose de développer un prototype basique pour emacs.
-- 
