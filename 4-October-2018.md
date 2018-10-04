@@ -38,11 +38,14 @@ Problèmes d'installation de lambapi qui ont freiné le portage.
 La partie dépendante de la représentation des termes fait ~160 lignes. L'équipe est confiante que ça devrait être facilement porté.
 
 
-## confluence checking in lambdapi?
+## Confluence checking in lambdapi?
+Le travail consiste simplement à printer des règles du lambda-pi vers la syntaxe de la compétition.
+Rodolphe se propose de s'en occuper.
 
 
-
-## tactics in lambdapi (Aris, Franck)
+## Tactics in lambdapi
+Les tactiques actuelles (`intro`, `refine`, `apply`, `refl`, `symetry`, `rewrite`) sont déjà assez satisfaisantes et permettent d'écrire manuellement de petites bibliothèques de preuves. Il faut souvent donner manuellement beaucoup de variables qui pourraient être inférées.
+Les méta-variables portent actuellement leur type (contextuel) ce qui génère des complexités avec les types dépendants.
 
 
 ## interface for lambdapi (Emilio)
