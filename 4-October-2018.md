@@ -44,8 +44,14 @@ Rodolphe se propose de s'en occuper.
 
 
 ## Tactics in lambdapi
-Les tactiques actuelles (`intro`, `refine`, `apply`, `refl`, `symetry`, `rewrite`) sont déjà assez satisfaisantes et permettent d'écrire manuellement de petites bibliothèques de preuves. Il faut souvent donner manuellement beaucoup de variables qui pourraient être inférées.
+Les tactiques actuelles (`intro`, `refine`, `apply`, `refl`, `symetry`, `rewrite`) ainsi que les quelques commandes sont déjà assez satisfaisantes et permettent d'écrire manuellement de petites bibliothèques de preuves. Il faut souvent donner manuellement beaucoup de variables qui pourraient être inférées.
 Les méta-variables portent actuellement leur type (contextuel) ce qui génère des complexités avec les types dépendants.
+L'ensemble de tactiques est satisfaisant. Possibilité d'ajouter une induction.
+
+Puisque les tactiques reposent sur l'existence de définitions particulière de la théorie (égalité de Leibniz, connecteurs logiques, principes d'induction, etc), Gilles suggère de factoriser ces définitions dans un fichier qui serait importé par toutes les théories qui souhaitent pouvoir utiliser les tactiques correspondantes.
+L'autre possibilité serait de paramétrer les tactiques par le nom des symboles sur lesquels elles reposent. C'est un peu plus lourd.
+
+Discussion: il faudrait développer des outils qui analysent les théories dans lesquelles les preuves sont faîtes et vérifient, au delà de la terminaison / confluence, que les réécritures correspondent à des définitions totales des fonctions, etc.
 
 
 ## interface for lambdapi (Emilio)
