@@ -72,9 +72,7 @@ Essayer de faire ce projet en partenariat avec une équipe Isabelle -> prendre u
 
 - 2ème proposition de Gilles:
 
-Faire une visite du labo par tous les élèves MPRI de Gilles, Bruno, etc mais aussi d'autres écoles (X, ENS, ENSIIE).
+Faire une visite du labo par tous les élèves MPRI de Gilles, Bruno, etc mais aussi d'autres écoles (X, ENS, ENSIIE, M2 FIIL/Orsay).
 -> Présentation du labo, petits exposés, présentation des sujets de stage, ...
 -> Opération séduction avec petits fours et cie
-Plutôt viser les M2 que les M1.
-
-
+Plutôt viser des M2 que des M1.
