@@ -54,8 +54,12 @@ L'autre possibilité serait de paramétrer les tactiques par le nom des symboles
 Discussion: il faudrait développer des outils qui analysent les théories dans lesquelles les preuves sont faîtes et vérifient, au delà de la terminaison / confluence, que les réécritures correspondent à des définitions totales des fonctions, etc.
 
 
-## interface for lambdapi (Emilio)
+## Interface for lambdapi
+Développement de l'interface pour Dedukti sous Atom (même si le framework est en bout de vie).
+Pour l'extension LSP, il est recommandé d'utiliser Emacs ou VSCode. Autres possibilités: Jupiter, Eclipse, etc
+Rodolphe a déjà un fichier de coloring VIM-mode.
+La technologie "Lense" permettrait sous emacs (mais pas Atom) d'avoir une fenêtre "Goal" qui montre le goal actuel.
 
 
-## internship proposals
+## Internship proposals
 
