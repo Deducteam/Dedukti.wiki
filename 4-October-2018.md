@@ -8,19 +8,45 @@
 - interface for lambdapi (Emilio)
 - internship proposals
 
+
 # CR
+
 ## New release of Dedukti?
 
-Quelques dernière PR a merger avant de faire la prochaine (et dernière) release de l' "ancien Dedukti".
+Quelques dernières PR à merger avant de faire la prochaine (et dernière) release de l' "ancien Dedukti".
 
-François a besoin d'une API bien précise pour faire marcher ses outils (Universo, DkMeta).
+Se pose la question de l'avenir des outils développés par François, sachant que le temps lui est compté.
+François a besoin d'une API bien précise pour faire marcher ses outils (Universo, DkMeta, ...).
 Faut-il créer la même API dans le "nouveau Dedukti" ? La charge de travail est estimée à quelques jours.
--> François et Franck se portent volontaires pour créer les features manquantes à lambdapi (règle de réécriture nommées, réécriture paramétrisable, etc)
+-> François et Franck se portent volontaires pour créer les features manquantes à lambdapi (règle de réécriture nommées, réécriture paramétrable, etc) et porter ces outils dans lambdapi.
+-> François doit d'abord finir ses softs, cleaner le code et le commenter.
 
 Syntaxe: Faut-il garder l'ancienne syntaxe et continuer à être capable de la parser ?
 Faut-il migrer tous les outils, tous les traducteurs vers la nouvelle syntaxe qui sera la seule à être supportée ?
+La nouvelle syntaxe utiliser un parser expressif qui explose en complexité sur des exemples très gros (fichiers générés).
 
-Gilles: intérêt à avoir deux syntaxes: une "user friendly" pour l'écriture manuelle de preuves et une autre pour la génération automatique de preuve.
+Gilles: intérêt à avoir deux syntaxes:
+- une "user friendly", très riche pour l'écriture manuelle de preuves.
+- une autre très rapide pour supporter les fichiers de preuves générés.
+Ne pas garder deux syntaxes par flemme.
 
 
+## SizeChangeTool in lambdapi
+
+Travail de séparation de l'intelligence interne à l'algo et de la représentation des termes fait.
+Problèmes d'installation de lambapi qui ont freiné le portage.
+La partie dépendante de la représentation des termes fait ~160 lignes. L'équipe est confiante que ça devrait être facilement porté.
+
+
+## confluence checking in lambdapi?
+
+
+
+## tactics in lambdapi (Aris, Franck)
+
+
+## interface for lambdapi (Emilio)
+
+
+## internship proposals
 
