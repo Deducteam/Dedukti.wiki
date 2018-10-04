@@ -64,9 +64,17 @@ Les interfaces sont en cours de développement, si Franck veut commencer à dév
 
 ## Internship proposals
 
-- Gilles:
+- Proposition de Gilles:
 
 Isabelle pourrait ne pas (ou plus) gérer le format OpenTheory.
 Nécessité d'avoir une sortie directement dans la syntaxe d'Isabelle.
-Essayer de faire ce projet en partenariat avec l'équipe de Tobias -> prendre un stagiaire allemand.
+Essayer de faire ce projet en partenariat avec une équipe Isabelle -> prendre un stagiaire allemand (ou autre).
+
+- 2ème proposition de Gilles:
+
+Faire une visite du labo par tous les élèves MPRI de Gilles, Bruno, etc mais aussi d'autres écoles (X, ENS, ENSIIE).
+-> Présentation du labo, petits exposés, présentation des sujets de stage, ...
+-> Opération séduction avec petits fours et cie
+Plutôt viser les M2 que les M1.
+
 
