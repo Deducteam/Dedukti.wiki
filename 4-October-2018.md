@@ -57,9 +57,15 @@ Discussion: il faudrait développer des outils qui analysent les théories dans 
 ## Interface for lambdapi
 Développement de l'interface pour Dedukti sous Atom (même si le framework est en bout de vie).
 Pour l'extension LSP, il est recommandé d'utiliser Emacs ou VSCode. Autres possibilités: Jupiter, Eclipse, etc
-Rodolphe a déjà un fichier de coloring VIM-mode.
-La technologie "Lense" permettrait sous emacs (mais pas Atom) d'avoir une fenêtre "Goal" qui montre le goal actuel.
+Rodolphe a déjà un fichier de coloring Vim-mode.
+La technologie "Lenses" permettrait sous Emacs (mais pas Atom) d'avoir une fenêtre "Goal" qui montre le goal actuel.
+Les interfaces sont en cours de développement, si Franck veut commencer à développer des preuves il peut utiliser le "hack" qui consiste à afficher le goal courant à chaque étape.
 
 
 ## Internship proposals
 
+
+- Gilles
+Isabelle pourrait ne pas (ou plus) gérer le format OpenTheory.
+Nécessité d'avoir une sortie directement dans la syntaxe d'Isabelle.
+Essayer de faire ce projet en partenariat avec l'équipe de Tobias -> prendre un stagiaire allemand.
