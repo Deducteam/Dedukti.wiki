@@ -1,7 +1,5 @@
-Program:
+# Program:
 - termination of rules in iProverModulo files? (G. Genestier, G. Burel)
-- reduction engine competition (François)
-- performances of lambdapi on ZenonModulo files (Rodolphe, Bruno)
 - new release of Dedukti?
 - SizeChangeTool in lambdapi (G. Genestier)
 - confluence checking in lambdapi?
@@ -9,3 +7,8 @@ Program:
 - tactics in lambdapi (Aris, Franck)
 - interface for lambdapi (Emilio)
 - internship proposals
+
+# CR
+## New release of Dedukti?
+
+
