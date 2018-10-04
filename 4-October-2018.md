@@ -64,8 +64,9 @@ Les interfaces sont en cours de développement, si Franck veut commencer à dév
 
 ## Internship proposals
 
+- Gilles:
 
-- Gilles
 Isabelle pourrait ne pas (ou plus) gérer le format OpenTheory.
 Nécessité d'avoir une sortie directement dans la syntaxe d'Isabelle.
 Essayer de faire ce projet en partenariat avec l'équipe de Tobias -> prendre un stagiaire allemand.
+
