@@ -8,7 +8,12 @@ Program:
 - termination checking in lambdapi (G. Genestier)
 - confluence checking in lambdapi?
 - rewriting modulo AC in lambdapi? (Gaspard)
-- tactics and libraries in lambdapi (Aris, Franck)
+- tactics and std lib in lambdapi (Aris, Franck)
 - interfaces for lambdapi (Emilio)
+- infix operators in lambdapi? (Rodolphe)
+- polarized rewriting in lambdapi? (G. Burel)
 - other novelties in lambdapi?
 - internship proposals
+  * decision trees in lambdapi
+  * heuristic for checking injectivity
+  * VSCode or Emacs plugin
