@@ -1,4 +1,4 @@
-date TBD: 29 November 2018?
+date: 29 November 2018
 
 Program:
 - termination of rules in iProverModulo files? (G. Genestier, G. Burel)
