@@ -6,11 +6,11 @@ Program:
 - performances of lambdapi on ZenonModulo files (Rodolphe, Bruno)
 - last release of Dedukti?
 - termination checking in lambdapi (G. Genestier)
-- confluence checking in lambdapi?
+- confluence checking in lambdapi (Rodolphe)
 - rewriting modulo AC in lambdapi? (Gaspard)
 - tactics and std lib in lambdapi (Aris, Franck)
 - interfaces for lambdapi (Emilio)
-- infix operators in lambdapi? (Rodolphe)
+- infix operators in lambdapi (Rodolphe)
 - polarized rewriting in lambdapi? (G. Burel)
 - other novelties in lambdapi?
 - internship proposals
