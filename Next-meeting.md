@@ -3,8 +3,9 @@ date: 29 November 2018
 Program:
 - termination of rules in iProverModulo files? (G. Genestier, G. Burel)
 - reduction engine competition (François)
+- private definitions (François, Guillaume)
 - performances of lambdapi on ZenonModulo files (Rodolphe, Bruno)
-- last release of Dedukti?
+- last release of Dedukti? (François, Gaspard)
 - termination checking in lambdapi (G. Genestier)
 - confluence checking in lambdapi (Rodolphe)
 - rewriting modulo AC in lambdapi? (Gaspard)
