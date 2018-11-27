@@ -1,4 +1,6 @@
-date: 29 November 2018
+Date: 5 December 2018, 10:00
+
+Place: LSV library
 
 Program:
 - termination of rules in iProverModulo files? (G. Genestier, G. Burel)
