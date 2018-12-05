@@ -22,31 +22,30 @@ Place: LSV library
 
 # Compte rendu
 
-
 ## Termination of iProverModulo rules
-Fichiers qui terminent pas: très peu.
-Rodolphe a fait tourné avec un timeout de 10sec. (100/2000 ne passent pas)
-Certains fichiers (30/100) terminent pourtant selon Guillaume mais prennent pus de 10sec à typechecker.
+Fichiers qui ne terminent pas: très peu.
+Rodolphe a fait tourner avec un timeout de 10sec. (100/2000 ne passent pas)
+Certains fichiers (30/100) devraient pourtant terminer selon Guillaume mais prennent plus de 10sec à typechecker.
 Guillaume va envoyer une shortist à Rodolphe pour qu'il les fasse tourner avec un timeout plus long.
 Dans les (70/2000) qui restent, Guillaume et Rodolphe sont en général d'accord sur la ligne qui pose problème (sauf pour 5/70 d'entre eux).
 
-Frédéric : il existe aussi des outils pour prouver la non-terminaison : un autre moyen pour classifier les fichiers iProver. PRoblème: ils sont seulement premier ordre (mais la plupart des fichiers de preuves sont simple et au premier ordre orientation de clause (pas forcément de Horn)).
+Frédéric : il existe aussi des outils pour prouver la non-terminaison : un autre moyen pour classifier les fichiers iProver. Problème: ils sont seulement premier ordre. Heureusement la plupart des fichiers de preuves sont simples et au premier ordre. Par exemple: orientation de clauses (pas forcément de Horn).
 
-Guillaume Burel devrait utiliser des outils pour n'envoyer à Dedukti que les fichiers qui sont confluents.
+Guillaume Burel devrait utiliser ces outils pour n'envoyer à Dedukti que les fichiers qui sont terminants.
 
 
 ## Private
-Utile pour la proof irrelevance et unsafe lift.
+Feature utile pour la proof irrelevance et unsafe lift.
 François / Guillaume / Gaspard -> Faire une PR pour lambdapi.
 
 
 ## Performance de lambdapi sur ZenonModulo
-Pas de progrès pour l'instant. Les preuves passent mais sont 3/5 fois plus lente que Dedukti.
+Pas de progrès pour l'instant. Les preuves passent mais sont 3/5 fois plus lentes que dans Dedukti.
 Peut-être que Bruno a fait des progrès sur ce sujet. Le relancer.
 
 ## Release de Dedukti
-En janvier, Dedukti passe en version 2.8 (last release)
-lambdapi sera Dedukti 3.0
+En janvier, Dedukti devra passer en version 2.8 (dernière release).
+lambdapi deviendra alors Dedukti 3.0
 Chaque PR sur Dedukti doit être dupliquée vers lambdapi pour être sur que les deux outils coïncident sur l'ancienne syntaxe.
 
 
@@ -78,7 +77,7 @@ Informer le stagiaire qu'il y a une certaine "hostilité" vis à vis des arbres 
 ## Tactics in lambdapi
 Nécessiter d'écrire la documentation pour chaque tactique.
 Début de "user manual" par Rodolphe qui explique en détail les tactiques.
-Faut-il un tutorial pour Dedukti ?
+Faut-il un tutoriel pour Dedukti ?
 -> Maintenant que c'est un prouveur interactif, il faudrait, oui.
 Avant, il faudrait une bibliothèque minimale avec un encodage des entiers, des listes, etc.
 Besoin d'une "induction du pauvre" pour pouvoir faire des preuves qui ressemblent à Coq.
@@ -105,7 +104,7 @@ On voudrait pouvoir unifier automatiquement mais il faut pouvoir proposer des ta
 Emilio a avancé, c'est intégré dans lambapi.
 Encore un peu de travail sur les tactiques. D'ici la semaine prochain ça pourrait être bon.
 -> Une fois que c'est fait on peut faire une release opam.
-A l'installation, un server LSP qui implémente le standrad est installé. N'importe quel éditeur peut ensuite implémenter un client (Atom, Emacs, VSCode) pour avoir un mode interactif. Actuellement il existe seulement un client pour Atom mais on aura rapidement le même sous Emacs et un jour sous VSCode aussi. La proposition de mettre Alexis sur ce projet a été refusée.
+A l'installation, un server LSP qui implémente le standard est installé. N'importe quel éditeur peut ensuite implémenter un client (Atom, Emacs, VSCode) pour avoir un mode interactif. Actuellement il existe seulement un client pour Atom mais on aura rapidement le même sous Emacs et un jour sous VSCode aussi. La proposition de mettre Alexis sur ce projet a été refusée.
 Possibilité d'écrire rapidement un client minimal qui affiche les informations, même pas proprement.
 
 
